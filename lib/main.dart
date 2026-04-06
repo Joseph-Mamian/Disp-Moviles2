@@ -1,10 +1,10 @@
-import 'package:ejemplo/config/theme/app_theme.dart';
-import 'package:ejemplo/presentation/screen/button/button_screen.dart';
-import 'package:ejemplo/presentation/screen/card/card_screen.dart';
-import 'package:ejemplo/presentation/screen/home/home.dart';
-import 'package:ejemplo/presentation/screen/settings/settings.dart';
-import 'package:ejemplo/providers/color_provider.dart';
-import 'package:ejemplo/providers/dark_provider.dart';
+import 'package:dispm/config/theme/app_theme.dart';
+import 'package:dispm/presentation/screen/button/button_screen.dart';
+import 'package:dispm/presentation/screen/card/card_screen.dart';
+import 'package:dispm/presentation/screen/home/home.dart';
+import 'package:dispm/presentation/screen/settings/settings.dart';
+import 'package:dispm/providers/color_provider.dart';
+import 'package:dispm/providers/dark_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
